@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="Research by Christian Page in genetic epidemiology,
+        intergenerational health, computational epidemiology,
+        reproductive health, and causal inference.">
+
+  <title>Research | Christian Page</title>
+
+  <style>
+
+    :root {
+      --navy: #17324d;
+      --teal: #087e83;
+      --background: #f7f9fb;
+      --text: #344054;
+      --border: #e4e7ec;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont,
+                   "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background: var(--background);
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--teal);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      background: white;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 0 24px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 20px 0;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    .nav-links a {
+      color: var(--navy);
+      font-size: 0.95rem;
+    }
+
+    .hero {
+      background: white;
+      padding: 85px 0;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.3rem);
+      line-height: 1.2;
+      color: var(--navy);
+      margin-bottom: 20px;
+    }
+
+    .subtitle {
+      color: var(--teal);
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      max-width: 820px;
+    }
+
+    section {
+      padding: 75px 0;
+    }
+
+    section:nth-of-type(even) {
+      background: white;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: 2rem;
+      margin-bottom: 25px;
+    }
+
+    h3 {
+      color: var(--navy);
+    }
+
+    .section-intro {
+      max-width: 850px;
+      font-size: 1.05rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+      gap: 25px;
+      margin-top: 35px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 30px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+    }
+
+    .card a {
+      font-weight: 600;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #edf5f5;
+      color: var(--teal);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 20px;
+      margin-bottom: 15px;
+    }
+
+    .research-list {
+      padding-left: 22px;
+      max-width: 850px;
+    }
+
+    .research-list li {
+      margin-bottom: 10px;
+    }
+
+    .highlight {
+      background: #edf5f5;
+    }
+
+    .project-link {
+      margin-top: 30px;
+      padding: 25px;
+      background: var(--background);
+      border-left: 4px solid var(--teal);
+      border-radius: 6px;
+    }
+
+    .project-link strong {
+      color: var(--navy);
+    }
+
+    footer {
+      background: var(--navy);
+      color: white;
+      padding: 45px 0;
+    }
+
+    footer a {
+      color: #a7e3e0;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 55px 0;
+      }
+
+      section {
+        padding: 45px 0;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+
+    <nav aria-label="Main navigation">
+
+      <a class="logo" href="index.html">
+        Christian Page
+      </a>
+
+      <div class="nav-links">
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="software.html">Software</a>
+        <a href="cv.html">About / CV</a>
+      </div>
+
+    </nav>
+
+  </div>
+</header>
+
+
+<!-- HERO -->
+
+<div class="hero">
+
+  <div class="container">
+
+    <div class="subtitle">
+      Research
+    </div>
+
+    <h1>
+      Understanding the determinants
+      of human health and disease
+    </h1>
+
+    <p>
+      My research integrates epidemiology, genetics,
+      statistics, and computational methods to investigate
+      how biological, environmental, and familial factors
+      shape human health across the life course.
+    </p>
+
+    <p>
+      A central theme of my work is the use of large-scale
+      population data, linked health registries, family
+      relationships, and molecular information to better
+      understand disease mechanisms and patterns of risk.
+    </p>
+
+  </div>
+
+</div>
+
+  <!-- TABLE OF CONTENTS -->
+
+<section class="toc-section">
+
+  <div class="container">
+
+    <h2>Explore My Research</h2>
+
+    <p class="section-intro">
+      My research spans four interconnected areas,
+      supported by statistical and computational methods.
+      Explore each area below.
+    </p>
+
+    <nav class="toc-grid" aria-label="Research topics">
+
+      <a class="toc-item" href="#intergenerational">
+        <span class="toc-number">01</span>
+        <span>
+          <strong>Intergenerational Epidemiology</strong>
+          <small>Familial clustering and transmission of disease</small>
+        </span>
+        <span class="toc-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="toc-item" href="#genetics">
+        <span class="toc-number">02</span>
+        <span>
+          <strong>Genetic and Molecular Epidemiology</strong>
+          <small>Genetics, epigenetics, and biomarkers</small>
+        </span>
+        <span class="toc-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="toc-item" href="#reproductive">
+        <span class="toc-number">03</span>
+        <span>
+          <strong>Reproductive and Life-Course Epidemiology</strong>
+          <small>Fertility, reproduction, and early-life health</small>
+        </span>
+        <span class="toc-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="toc-item" href="#chronic-disease">
+        <span class="toc-number">04</span>
+        <span>
+          <strong>Chronic Disease and Causal Inference</strong>
+          <small>Multimorbidity, pain, and causal mechanisms</small>
+        </span>
+        <span class="toc-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="toc-item" href="#computational">
+        <span class="toc-number">05</span>
+        <span>
+          <strong>Statistical and Computational Methods</strong>
+          <small>Statistical modelling and reproducible research</small>
+        </span>
+        <span class="toc-arrow" aria-hidden="true">→</span>
+      </a>
+
+    </nav>
+
+  </div>
+
+</section>
+
+<!-- INTERGENERATIONAL -->
+
+<section id="intergenerational">
+
+  <div class="container">
+
+    <span class="tag">
+      Research Area 01
+    </span>
+
+    <h2>
+      Intergenerational Epidemiology
+    </h2>
+
+    <p class="section-intro">
+      Health and disease are not distributed randomly
+      across families. Genetic inheritance, shared
+      environments, social conditions, and life-course
+      exposures contribute to similarities in health
+      between relatives and across generations.
+    </p>
+
+    <p class="section-intro">
+      My research aims to understand how diseases
+      cluster within families, how risks are transmitted
+      across generations, and which mechanisms
+      contribute to these patterns.
+    </p>
+
+    <h3>Key research questions</h3>
+
+    <ul class="research-list">
+      <li>
+        How strongly do different diseases cluster
+        within families and across generations?
+      </li>
+
+      <li>
+        To what extent can familial associations
+        be explained by genetic inheritance,
+        shared environments, or social transmission?
+      </li>
+
+      <li>
+        How do patterns of familial disease risk
+        change across the life course?
+      </li>
+
+      <li>
+        Can population-wide family structures
+        help identify mechanisms underlying
+        intergenerational health inequalities?
+      </li>
+    </ul>
+
+    <h3>Methods and data</h3>
+
+    <p class="section-intro">
+      This research combines multigenerational
+      family structures with longitudinal health
+      registry data. Analytical approaches include
+      family-based statistical models, multilevel
+      methods, and analyses of familial aggregation.
+    </p>
+
+    <div class="project-link">
+
+      <strong>Related research project</strong>
+
+      <p>
+        Intergenerational Transmission of Health
+        and Disease
+      </p>
+
+      <a href="projects/intergenerational.html">
+        Explore project →
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- GENETIC EPIDEMIOLOGY -->
+
+<section id="genetics">
+
+  <div class="container">
+
+    <span class="tag">
+      Research Area 02
+    </span>
+
+    <h2>
+      Genetic and Molecular Epidemiology
+    </h2>
+
+    <p class="section-intro">
+      Genetic variation and molecular processes
+      contribute to individual differences in
+      susceptibility to complex diseases.
+    </p>
+
+    <p class="section-intro">
+      My work involves the analysis of genetic,
+      epigenetic, and other molecular data to
+      investigate disease mechanisms and
+      the biological consequences of
+      environmental exposures.
+    </p>
+
+    <h3>Key research questions</h3>
+
+    <ul class="research-list">
+      <li>
+        How does genetic variation contribute
+        to the risk of complex diseases?
+      </li>
+
+      <li>
+        How can molecular biomarkers improve
+        our understanding of disease mechanisms?
+      </li>
+
+      <li>
+        What role does DNA methylation play
+        in the relationship between environmental
+        exposures and health outcomes?
+      </li>
+
+      <li>
+        How can statistical methods improve
+        the analysis of high-dimensional
+        molecular data?
+      </li>
+    </ul>
+
+    <h3>Methods and data</h3>
+
+    <p class="section-intro">
+      Statistical genetics, epigenome-wide
+      association studies, molecular biomarkers,
+      and computational methods for
+      high-dimensional biological data.
+    </p>
+
+    <div class="project-link">
+
+      <strong>Related software</strong>
+
+      <p>
+        DMRScan: An R/Bioconductor package for
+        detecting differentially methylated regions
+        while controlling genome-wide significance.
+      </p>
+
+      <a href="https://github.com/christpa/DMRScan">
+        View DMRScan on GitHub →
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- REPRODUCTIVE EPIDEMIOLOGY -->
+
+<section id="reproductive">
+
+  <div class="container">
+
+    <span class="tag">
+      Research Area 03
+    </span>
+
+    <h2>
+      Reproductive and Life-Course Epidemiology
+    </h2>
+
+    <p class="section-intro">
+      Reproductive health is influenced by
+      genetic, biological, environmental,
+      and behavioural factors.
+    </p>
+
+    <p class="section-intro">
+      My research examines determinants of
+      fertility and reproductive outcomes,
+      as well as the potential long-term
+      health consequences of reproductive
+      and early-life exposures.
+    </p>
+
+    <h3>Key research questions</h3>
+
+    <ul class="research-list">
+      <li>
+        Which biological and environmental
+        factors influence reproductive health?
+      </li>
+
+      <li>
+        How are fertility and subfertility
+        associated with genetic and
+        molecular characteristics?
+      </li>
+
+      <li>
+        What are the potential consequences
+        of medication exposures for
+        reproductive outcomes?
+      </li>
+
+      <li>
+        How do reproductive and early-life
+        factors influence health across
+        the life course?
+      </li>
+    </ul>
+
+    <h3>Methods and data</h3>
+
+    <p class="section-intro">
+      Population-based cohorts, reproductive
+      health registries, prescription data,
+      genetic information, and molecular
+      biomarkers.
+    </p>
+
+    <div class="grid">
+
+      <div class="card">
+
+        <h3>START</h3>
+
+        <p>
+          The Study of Assisted Reproductive
+          Technology investigates subfertility,
+          assisted reproduction, and associated
+          health outcomes.
+        </p>
+
+        <a href="projects/start.html">
+          Explore project →
+        </a>
+
+      </div>
+
+      <div class="card">
+
+        <h3>SPERM-Rx</h3>
+
+        <p>
+          A research concept investigating
+          prescription medication use and
+          male reproductive health.
+        </p>
+
+        <a href="projects/sperm-rx.html">
+          Explore research concept →
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CHRONIC DISEASE -->
+
+<section id="chronic-disease">
+
+  <div class="container">
+
+    <span class="tag">
+      Research Area 04
+    </span>
+
+    <h2>
+      Chronic Disease Epidemiology
+      and Causal Inference
+    </h2>
+
+    <p class="section-intro">
+      Chronic diseases frequently co-occur,
+      creating complex patterns of multimorbidity
+      that may reflect shared biological,
+      environmental, and behavioural mechanisms.
+    </p>
+
+    <p class="section-intro">
+      My research applies epidemiological
+      and statistical methods to investigate
+      associations between chronic conditions
+      and identify potential causal pathways.
+    </p>
+
+    <h3>Key research questions</h3>
+
+    <ul class="research-list">
+      <li>
+        Why do chronic diseases and related
+        health conditions frequently co-occur?
+      </li>
+
+      <li>
+        What mechanisms connect chronic pain
+        with cardiovascular and mental health?
+      </li>
+
+      <li>
+        How can observational population data
+        be used to investigate causal effects?
+      </li>
+
+      <li>
+        Which statistical approaches are most
+        appropriate for complex longitudinal
+        epidemiological data?
+      </li>
+    </ul>
+
+    <h3>Methods and data</h3>
+
+    <p class="section-intro">
+      Longitudinal epidemiology, causal inference,
+      multivariable statistical modelling,
+      and linked population-based health data.
+    </p>
+
+    <div class="project-link">
+
+      <strong>Related research project</strong>
+
+      <p>
+        PainFACT: Investigating mechanisms
+        linking chronic pain, hyperalgesia,
+        and multimorbidity.
+      </p>
+
+      <a href="projects/painfact.html">
+        Explore project →
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- COMPUTATIONAL METHODS -->
+
+<section class="highlight" id="computational">
+
+  <div class="container">
+
+    <h2>
+      Statistical and Computational Methods
+    </h2>
+
+    <p class="section-intro">
+      Across these research areas, I develop
+      and apply statistical methods for
+      analysing complex population-based
+      and molecular datasets.
+    </p>
+
+    <div class="grid">
+
+      <div class="card">
+
+        <h3>Longitudinal Data</h3>
+
+        <p>
+          Statistical modelling of repeated
+          observations and time-dependent
+          health outcomes.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Family-Based Models</h3>
+
+        <p>
+          Analysis of familial clustering,
+          relatedness, and multigenerational
+          health data.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Causal Inference</h3>
+
+        <p>
+          Methods for evaluating causal
+          relationships using observational
+          epidemiological data.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Statistical Computing</h3>
+
+        <p>
+          Reproducible workflows and
+          computational tools, primarily
+          implemented in R.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- COLLABORATION -->
+
+<section>
+
+  <div class="container">
+
+    <h2>Collaboration</h2>
+
+    <p class="section-intro">
+      I welcome collaborations involving
+      genetic epidemiology, population registries,
+      intergenerational health, reproductive
+      epidemiology, and statistical methodology.
+    </p>
+
+    <p>
+      <a href="mailto:Christian.Page@fhi.no">
+        Christian.Page@fhi.no
+      </a>
+    </p>
+
+    <p>
+      <a href="publications.html">
+        Publications →
+      </a>
+
+      &nbsp; | &nbsp;
+
+      <a href="software.html">
+        Research software →
+      </a>
+    </p>
+
+  </div>
+
+</section>
+
+
+<footer>
+
+  <div class="container">
+
+    <p>© Christian Page</p>
+
+    <p>
+      Genetic and Computational Epidemiology<br>
+      Norwegian Institute of Public Health
+    </p>
+
+    <p>
+      <a href="https://orcid.org/0000-0002-1897-3666">
+        ORCID
+      </a>
+
+      &nbsp; | &nbsp;
+
+      <a href="https://github.com/christpa">
+        GitHub
+      </a>
+
+      &nbsp; | &nbsp;
+
+      <a href="https://scholar.google.com/citations?user=l2m-0EkAAAAJ">
+        Google Scholar
+      </a>
+    </p>
+
+  </div>
+
+</footer>
+
+</body>
+</html>
