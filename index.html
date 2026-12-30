@@ -1,10 +1,606 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="Christian Page - Research in genetic epidemiology,
+        computational epidemiology, and intergenerational health.">
+
+  <title>Christian Page | Computational Epidemiology</title>
+
+  <style>
+
+    :root {
+      --navy: #17324d;
+      --teal: #087e83;
+      --background: #f7f9fb;
+      --text: #344054;
+      --border: #e4e7ec;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont,
+                   "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background: var(--background);
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--teal);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      background: white;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 0 24px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 20px 0;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    .nav-links a {
+      color: var(--navy);
+      font-size: 0.95rem;
+    }
+
+    .hero {
+      background: white;
+      padding: 100px 0 90px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      line-height: 1.2;
+      color: var(--navy);
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 750px;
+    }
+
+    .subtitle {
+      color: var(--teal);
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    .buttons {
+      margin-top: 35px;
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 22px;
+      background: var(--teal);
+      color: white;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    .button:hover {
+      background: var(--navy);
+      text-decoration: none;
+    }
+
+    .button.secondary {
+      background: white;
+      color: var(--teal);
+      border: 1px solid var(--teal);
+    }
+
+    section {
+      padding: 65px 0;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: 2rem;
+      margin-bottom: 25px;
+    }
+
+    h3 {
+      color: var(--navy);
+      margin-top: 0;
+    }
+
+    .section-intro {
+      max-width: 800px;
+      margin-bottom: 35px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 30px;
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+    }
+
+    .card p {
+      font-size: 0.95rem;
+    }
+
+    .card a {
+      font-weight: 600;
+    }
+
+    .highlight {
+      background: #edf5f5;
+    }
+
+    .publication {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .publication strong {
+      color: var(--navy);
+    }
+
+    footer {
+      background: var(--navy);
+      color: white;
+      padding: 45px 0;
+    }
+
+    footer a {
+      color: #a7e3e0;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 65px 0;
+      }
+
+      section {
+        padding: 45px 0;
+      }
+    }
+
+  </style>
+</head>
+
 <body>
-<h1>Research group on Intergenerational Transmission of Health and Disease </h1>
-<p>
-   The reseach group is focusing on research into pregnancy health and intergenerational transmission. 
-  The reserach group is lead by Dr. Page, with group X <a href="https://christpa.github.io/members.html">group members</a>. 
-  </p>
+
+<header>
+  <div class="container">
+
+    <nav aria-label="Main navigation">
+
+      <a class="logo" href="index.html">
+        Christian Page
+      </a>
+
+      <div class="nav-links">
+        <a href="research.html">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="publications.html">Publications</a>
+        <a href="software.html">Software</a>
+        <a href="cv.html">About / CV</a>
+      </div>
+
+    </nav>
+
+  </div>
+</header>
+
+
+<!-- HERO -->
+
+<div class="hero">
+
+  <div class="container">
+
+    <div class="subtitle">
+      Genetic & Computational Epidemiology
+    </div>
+
+    <h1>
+      Understanding health and disease
+      through population data
+    </h1>
+
+    <p>
+      I'm Christian Page, a researcher at the Norwegian
+      Institute of Public Health.
+
+      My research combines epidemiology, genetics,
+      statistics, and computational methods to understand
+      the determinants of human health and disease.
+    </p>
+
+    <div class="buttons">
+
+      <a class="button" href="research.html">
+        Explore my research
+      </a>
+
+      <a class="button secondary"
+         href="publications.html">
+        Publications
+      </a>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- RESEARCH -->
+
+<section>
+
+  <div class="container">
+
+    <h2>Research interests</h2>
+
+    <p class="section-intro">
+      My work focuses on integrating population-based
+      health data, family relationships, genetic information,
+      and advanced statistical methods.
+    </p>
+
+    <div class="grid">
+
+      <div class="card">
+
+        <h3>Intergenerational Epidemiology</h3>
+
+        <p>
+          Understanding how diseases and health risks
+          cluster within families and are transmitted
+          across generations.
+        </p>
+
+        <a href="research.html#intergenerational">
+          Learn more →
+        </a>
+
+      </div>
+
+
+      <div class="card">
+
+        <h3>Genetic Epidemiology</h3>
+
+        <p>
+          Investigating genetic contributions to complex
+          diseases and the interplay between genetic
+          and environmental factors.
+        </p>
+
+        <a href="research.html#genetics">
+          Learn more →
+        </a>
+
+      </div>
+
+
+      <div class="card">
+
+        <h3>Computational Epidemiology</h3>
+
+        <p>
+          Developing statistical and computational
+          approaches for large-scale population data,
+          health registries, and molecular biomarkers.
+        </p>
+
+        <a href="research.html#computational">
+          Learn more →
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section class="highlight">
+
+  <div class="container">
+
+    <h2>Research projects</h2>
+
+    <p class="section-intro">
+      Selected research activities spanning family-based
+      epidemiology, reproductive health, and chronic disease.
+    </p>
+
+    <div class="grid">
+
+      <div class="card">
+
+        <h3>
+          Intergenerational Transmission
+          of Health and Disease
+        </h3>
+
+        <p>
+          Investigating familial clustering of disease
+          across generations using linked population
+          registries and family structures.
+        </p>
+
+        <a href="projects/intergenerational.html">
+          Project details →
+        </a>
+
+      </div>
+
+
+      <div class="card">
+
+        <h3>PainFACT</h3>
+
+        <p>
+          Investigating biological and causal mechanisms
+          linking chronic pain with comorbid conditions
+          and multimorbidity.
+        </p>
+
+        <a href="projects/painfact.html">
+          Project details →
+        </a>
+
+      </div>
+
+
+      <div class="card">
+
+        <h3>Reproductive Epidemiology</h3>
+
+        <p>
+          Studying reproductive health, fertility,
+          and the biological and environmental
+          determinants of reproductive outcomes.
+        </p>
+
+        <a href="projects.html">
+          View projects →
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- PUBLICATIONS -->
+
+<section>
+
+  <div class="container">
+
+    <h2>Selected publications</h2>
+
+    <div class="publication">
+
+      <strong>
+        Assessing genome-wide significance for the
+        detection of differentially methylated regions
+      </strong>
+
+      <p>
+        Page CM et al. (2018).
+        Statistical Applications in Genetics
+        and Molecular Biology.
+      </p>
+
+      <a href="https://doi.org/10.1515/sagmb-2017-0050">
+        View publication →
+      </a>
+
+    </div>
+
+
+    <div class="publication">
+
+      <strong>
+        DNA methylation in newborns conceived
+        by assisted reproductive technology
+      </strong>
+
+      <p>
+        Håberg SE et al. (2022).
+        Nature Communications.
+      </p>
+
+    </div>
+
+
+    <p style="margin-top: 30px;">
+
+      <a href="publications.html">
+        View selected publications →
+      </a>
+
+      &nbsp; | &nbsp;
+
+      <a href="https://scholar.google.com/citations?user=l2m-0EkAAAAJ">
+        Google Scholar →
+      </a>
+
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- SOFTWARE -->
+
+<section class="highlight">
+
+  <div class="container">
+
+    <h2>Research software</h2>
+
+    <div class="grid">
+
+      <div class="card">
+
+        <h3>DMRScan</h3>
+
+        <p>
+          An R/Bioconductor package for identifying
+          differentially methylated regions while
+          controlling genome-wide significance.
+        </p>
+
+        <a href="https://github.com/christpa/DMRScan">
+          View on GitHub →
+        </a>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Reproducible Research</h3>
+
+        <p>
+          Statistical workflows, analytical methods,
+          and computational tools for epidemiological
+          research.
+        </p>
+
+        <a href="software.html">
+          Explore software →
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section>
+
+  <div class="container">
+
+    <h2>Connect</h2>
+
+    <p>
+      I welcome scientific collaborations involving
+      genetic epidemiology, population registries,
+      causal inference, and computational methods.
+    </p>
+
+    <p>
+      <strong>Email:</strong>
+      <a href="mailto:Christian.Page@fhi.no">
+        Christian.Page@fhi.no
+      </a>
+    </p>
+
+    <p>
+      <a href="https://orcid.org/0000-0002-1897-3666">
+        ORCID
+      </a>
+
+      &nbsp; | &nbsp;
+
+      <a href="https://github.com/christpa">
+        GitHub
+      </a>
+
+      &nbsp; | &nbsp;
+
+      <a href="https://christpa.github.io/cv.html">
+        Curriculum Vitae
+      </a>
+    </p>
+
+  </div>
+
+</section>
+
+
+<footer>
+
+  <div class="container">
+
+    <p>
+      © Christian Page
+    </p>
+
+    <p>
+      Researcher in Genetic and Computational Epidemiology
+      <br>
+      Norwegian Institute of Public Health
+    </p>
+
+  </div>
+
+</footer>
+
 </body>
 </html>
