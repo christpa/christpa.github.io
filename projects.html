@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="Research projects by Christian Page in genetic
+        epidemiology, computational epidemiology,
+        reproductive health, and intergenerational disease.">
+
+  <title>Research Projects | Christian Page</title>
+
+  <style>
+    :root {
+      --navy: #17324d;
+      --teal: #087e83;
+      --background: #f7f9fb;
+      --text: #344054;
+      --border: #e4e7ec;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont,
+                   "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background: var(--background);
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--teal);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      background: white;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 0 24px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 20px 0;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    .nav-links a {
+      color: var(--navy);
+      font-size: 0.95rem;
+    }
+
+    .hero {
+      background: white;
+      padding: 80px 0;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.3rem);
+      line-height: 1.2;
+      color: var(--navy);
+      margin-bottom: 20px;
+    }
+
+    .subtitle {
+      color: var(--teal);
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      max-width: 800px;
+    }
+
+    section {
+      padding: 65px 0;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: 2rem;
+      margin-bottom: 25px;
+    }
+
+    h3 {
+      color: var(--navy);
+      margin-top: 0;
+    }
+
+    .section-intro {
+      max-width: 800px;
+      margin-bottom: 35px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+    }
+
+    .card a {
+      font-weight: 600;
+      margin-top: auto;
+    }
+
+    .status {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+    }
+
+    .ongoing {
+      background: #e2f3ed;
+      color: #176b4d;
+    }
+
+    .completed {
+      background: #edf0f4;
+      color: #526174;
+    }
+
+    .proposed {
+      background: #fff1d6;
+      color: #926300;
+    }
+
+    .project-meta {
+      font-size: 0.85rem;
+      color: #667085;
+      margin-bottom: 15px;
+    }
+
+    .highlight {
+      background: #edf5f5;
+    }
+
+    footer {
+      background: var(--navy);
+      color: white;
+      padding: 45px 0;
+    }
+
+    footer a {
+      color: #a7e3e0;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 55px 0;
+      }
+
+      section {
+        padding: 45px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+
+    <nav aria-label="Main navigation">
+
+      <a class="logo" href="index.html">
+        Christian Page
+      </a>
+
+      <div class="nav-links">
+        <a href="research.html">Research</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="publications.html">Publications</a>
+        <a href="software.html">Software</a>
+        <a href="cv.html">About / CV</a>
+      </div>
+
+    </nav>
+
+  </div>
+</header>
+
+
+<!-- HERO -->
+
+<div class="hero">
+
+  <div class="container">
+
+    <div class="subtitle">
+      Research Portfolio
+    </div>
+
+    <h1>Research Projects</h1>
+
+    <p>
+      My research investigates the genetic, environmental,
+      and familial determinants of human health and disease.
+
+      I combine population-based epidemiology, molecular
+      data, and computational methods to address questions
+      about disease mechanisms, intergenerational health,
+      reproductive outcomes, and chronic conditions.
+    </p>
+
+  </div>
+
+</div>
+
+
+<!-- CURRENT PROJECTS -->
+
+<section>
+
+  <div class="container">
+
+    <h2>Current Research</h2>
+
+    <p class="section-intro">
+      Selected ongoing research activities and
+      scientific collaborations.
+    </p>
+
+    <div class="grid">
+
+      <!-- INTERGENERATIONAL -->
+
+      <article class="card">
+
+        <span class="status ongoing">
+          Research direction
+        </span>
+
+        <h3>
+          Intergenerational Transmission
+          of Health and Disease
+        </h3>
+
+        <div class="project-meta">
+          Family-based epidemiology
+        </div>
+
+        <p>
+          Investigating how diseases cluster within
+          families and across generations using linked
+          population registries and family structures.
+        </p>
+
+        <p>
+          The research aims to distinguish genetic,
+          environmental, and familial contributions
+          to disease risk using longitudinal and
+          family-based analytical approaches.
+        </p>
+
+        <a href="projects/intergenerational.html">
+          Explore research →
+        </a>
+
+      </article>
+
+
+      <!-- START -->
+
+      <article class="card">
+
+        <span class="status ongoing">
+          Ongoing
+        </span>
+
+        <h3>
+          Study of Assisted Reproductive
+          Technology (START)
+        </h3>
+
+        <div class="project-meta">
+          2018–2028 | Reproductive epidemiology
+        </div>
+
+        <p>
+          Investigating health consequences of
+          subfertility and assisted reproductive
+          technologies.
+        </p>
+
+        <p>
+          The project examines genetic and epigenetic
+          differences associated with fertility,
+          subfertility, and reproductive treatment.
+        </p>
+
+        <a href="projects/start.html">
+          Project details →
+        </a>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- PROPOSED PROJECTS -->
+
+<section class="highlight">
+
+  <div class="container">
+
+    <h2>Emerging Research</h2>
+
+    <p class="section-intro">
+      Research concepts and methodological developments
+      being explored for future studies.
+    </p>
+
+    <div class="grid">
+
+      <!-- SPERM-RX -->
+
+      <article class="card">
+
+        <span class="status proposed">
+          Research concept
+        </span>
+
+        <h3>
+          SPERM-Rx
+        </h3>
+
+        <div class="project-meta">
+          Male reproductive health
+        </div>
+
+        <p>
+          Investigating associations between
+          prescription medication use and male
+          reproductive health.
+        </p>
+
+        <p>
+          The proposed research combines population
+          health data, medication histories, semen
+          parameters, and molecular biomarkers.
+        </p>
+
+        <a href="projects/sperm-rx.html">
+          Research concept →
+        </a>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- COMPLETED PROJECTS -->
+
+<section>
+
+  <div class="container">
+
+    <h2>Previous Research</h2>
+
+    <p class="section-intro">
+      Selected completed projects and research activities.
+    </p>
+
+    <div class="grid">
+
+      <!-- PAINFACT -->
+
+      <article class="card">
+
+        <span class="status completed">
+          Previous research
+        </span>
+
+        <h3>PainFACT</h3>
+
+        <div class="project-meta">
+          2022–2025 | Pain epidemiology
+        </div>
+
+        <p>
+          Investigating causal mechanisms linking
+          chronic pain and hyperalgesia with anxiety,
+          depression, fatigue, cardiovascular disease,
+          and multimorbidity.
+        </p>
+
+        <p>
+          The research combines epidemiological
+          and biological approaches to better
+          understand chronic pain and associated
+          health conditions.
+        </p>
+
+        <a href="projects/painfact.html">
+          Project details →
+        </a>
+
+      </article>
+
+
+      <!-- DMRSCAN -->
+
+      <article class="card">
+
+        <span class="status completed">
+          Methodological research
+        </span>
+
+        <h3>
+          DMRScan
+        </h3>
+
+        <div class="project-meta">
+          Statistical genetics | Epigenomics
+        </div>
+
+        <p>
+          Development of statistical methods for
+          detecting differentially methylated
+          genomic regions while controlling
+          genome-wide significance.
+        </p>
+
+        <p>
+          The resulting R/Bioconductor package
+          supports flexible statistical modelling
+          of DNA methylation data.
+        </p>
+
+        <a href="https://github.com/christpa/DMRScan">
+          View software →
+        </a>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- METHODS -->
+
+<section class="highlight">
+
+  <div class="container">
+
+    <h2>Methods and Approaches</h2>
+
+    <p class="section-intro">
+      Across these projects, I develop and apply
+      statistical and computational approaches
+      to complex epidemiological data.
+    </p>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Population Registries</h3>
+        <p>
+          Longitudinal analysis of linked
+          population-based health registries.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Family-Based Designs</h3>
+        <p>
+          Multigenerational family structures,
+          familial clustering, and relatedness.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Molecular Epidemiology</h3>
+        <p>
+          Integration of genetic, epigenetic,
+          and other biological markers.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Statistical Modelling</h3>
+        <p>
+          Longitudinal models, causal inference,
+          and computational statistical methods.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- COLLABORATION -->
+
+<section>
+
+  <div class="container">
+
+    <h2>Research Collaboration</h2>
+
+    <p>
+      I welcome collaborations involving
+      genetic epidemiology, population registries,
+      intergenerational health, reproductive
+      epidemiology, and statistical methods.
+    </p>
+
+    <p>
+      For scientific inquiries, please contact:
+    </p>
+
+    <p>
+      <a href="mailto:Christian.Page@fhi.no">
+        Christian.Page@fhi.no
+      </a>
+    </p>
+
+  </div>
+
+</section>
+
+
+<footer>
+
+  <div class="container">
+
+    <p>© Christian Page</p>
+
+    <p>
+      Genetic and Computational Epidemiology<br>
+      Norwegian Institute of Public Health
+    </p>
+
+    <p>
+      <a href="https://orcid.org/0000-0002-1897-3666">
+        ORCID
+      </a>
+
+      &nbsp; | &nbsp;
+
+      <a href="https://github.com/christpa">
+        GitHub
+      </a>
+
+      &nbsp; | &nbsp;
+
+      <a href="https://scholar.google.com/citations?user=l2m-0EkAAAAJ">
+        Google Scholar
+      </a>
+    </p>
+
+  </div>
+
+</footer>
+
+</body>
+</html>
