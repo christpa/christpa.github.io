@@ -1,308 +1,690 @@
 <!DOCTYPE html>
-<html>
-<head>
-<style>
+<html lang="en">
 
-html{
-    font-family: 'Open Sans',sans-serif;
-    background: whitesmoke;
-}
-a{
-    text-decoration: none;
-    color: black;
-}
-hr{
-    background: grey;
-}
-#container{
-    position: relative;
-    display: flex;
-}
-#profile{
-    flex: 15%;
-    display: block;
-    position: relative;
-    margin: 5% 2% 0 10%;
-    width: 100%;
-    height: 100%;
-}
-#info-cards{
-    flex: 55%;
-    display: block;
-    margin-top: 5%;
-    margin-right: 10%;
-    width: 100%;
-    height: 100%;
-}
-#image{
-    position: relative;
-    overflow: hidden;
-}
-#image,#profile-photo{
-    position: relative;
-    width: 267px;
-    height: 300px;
-    border-radius: 10px;
-}
-#image > a{
-    position: absolute;
-    top:0;
-    left:0;
-    background: rgba(0,0,0,0.5) !important;
-    height: 100%;
-    width: 100%;
-    display: none;
-}
-#image > a > i{
-    -webkit-text-stroke: 1px #ffffffdd;
-    padding: 40%;
-}
-#image:hover a{
-    display: block;
-}
-#name{
-    font-size: 23px !important;
-    line-height: 20px !important;
-}
-#about,.card > ul > li{
-    padding: 0 0 0 15px;
-    position: relative;
-    display: inline-block;
-    width: 100%;
-}
-#about{
-    font-size: 20px !important;
-    padding: 0 !important;
-}
-#name, #about > p{
-    font-weight: bolder;
-    font-family: 'Open Sans', sans-serif;
-}
-#email{
-    font-size: 15px !important;
-    font-weight: bold !important;
-    font-family: 'Cutive Mono',monospace;
-}
-#college,#email,#year-graduation,#education,#more-about,#telephone,#fax{
-    color: #555;
-    font-size: 13.5px;
-}
-strong,span{
-    color: black;
-    font-size: 16px;
-}
-#social-links,#about{
-    display: inline-block;
-}
-#social-links{
-    margin-bottom: 12px;
-}
-#social-links a{
-    margin: 0 10px;
-}
-#edit-intro{
-    display: block;
-    color:#097bbf;
-    font-family: 'Nunito', sans-serif;
-}
-.fab{
-    font-size: 1.1em;
-}
-.fab,.fas{
-    color: whitesmoke;
-}
-#about > a{
-    top: 4px;
-    right: 8px;
-}
-.edit{
-    top: 19px;
-    right: 10px;
-}
-#about > a, .edit{
-    position: absolute;
-    font-size: 15px !important;
-}
-.stroke-transparent {
- -webkit-text-stroke: 1px #000;
- -webkit-text-fill-color: transparent;
-}
-.blue{
-    color: #097bbf !important;
-    font-size: 13px;
-}
-.stroke-transparent-blue {
- -webkit-text-stroke: 1px #097bbf;
- -webkit-text-fill-color: transparent;
-}
-.card{
-    box-shadow: 0 3px 10px 0 rgba(0,0,0,.1);
-    overflow-x: hidden;
-    margin-bottom: 30px;
-    padding: 15px 30px 30px 30px;
-    background-color: #fff;
-}
-.card > p{
-    color: #0e141e;
-    font-weight: bolder;
-    font-size: 18px;
-    line-height: 2;
-}
-.card > p > i{
-    font-size: 18px;
-}
-.card > a{
-    font-weight: 400;
-    font-size: 15px;
-    margin: 0;
-    margin-left: 25px;
-    padding: 0;
-    border: 0;
-    height: auto;
-    background: transparent;
-    color: #097bbf;
-    outline: none;
-    cursor: pointer;
-}
-.card > ul{
-    list-style-type: none;
-}
-.tags{
-    font-size: 17px;
-    font-weight: bolder;
-}
-.tags ~ a{
-    display: none !important;
-}
-.tags span{
-    font-size: 14px;
-    font-weight: normal;
-    color: #0e141e;
-}
-.tags span span{
-    color: #738f93;
-}
-@media screen and (max-width:1090px){
-    #profile{
-        margin-left: 5%;
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="Academic CV of Christian Page, researcher in
+        genetic and computational epidemiology at the
+        Norwegian Institute of Public Health.">
+
+  <title>CV | Christian Page</title>
+
+  <style>
+    :root {
+      --navy: #17324d;
+      --teal: #087e83;
+      --background: #f7f9fb;
+      --text: #344054;
+      --border: #e4e7ec;
     }
-}
-@media screen and (max-width:850px){
-    #container{
-        display: block;
+
+    * {
+      box-sizing: border-box;
     }
-    #profile{
-        width: 90%;
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont,
+                   "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background: var(--background);
+      line-height: 1.7;
     }
-    .card{
-        margin: 0 5%;
-        margin-bottom: 30px;
+
+    a {
+      color: var(--teal);
+      text-decoration: none;
     }
-}
-</style>
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      background: white;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 0 24px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 20px 0;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    .nav-links a {
+      color: var(--navy);
+      font-size: 0.95rem;
+    }
+
+    .hero {
+      background: white;
+      padding: 80px 0;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.3rem);
+      line-height: 1.2;
+      color: var(--navy);
+      margin-bottom: 15px;
+    }
+
+    .subtitle {
+      color: var(--teal);
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    .hero p {
+      max-width: 780px;
+      font-size: 1.1rem;
+    }
+
+    .profile-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    section {
+      padding: 60px 0;
+    }
+
+    section:nth-of-type(even) {
+      background: white;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: 2rem;
+      margin-bottom: 30px;
+    }
+
+    h3 {
+      color: var(--navy);
+      margin-top: 0;
+    }
+
+    .timeline {
+      border-left: 3px solid var(--teal);
+      padding-left: 30px;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 35px;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -39px;
+      top: 8px;
+      width: 14px;
+      height: 14px;
+      background: var(--teal);
+      border-radius: 50%;
+    }
+
+    .date {
+      color: var(--teal);
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .institution {
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 30px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+    }
+
+    .highlight {
+      background: #edf5f5;
+    }
+
+    .publication {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .publication strong {
+      color: var(--navy);
+    }
+
+    footer {
+      background: var(--navy);
+      color: white;
+      padding: 45px 0;
+    }
+
+    footer a {
+      color: #a7e3e0;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 55px 0;
+      }
+
+      section {
+        padding: 40px 0;
+      }
+
+      .timeline {
+        padding-left: 22px;
+      }
+
+      .timeline-item::before {
+        left: -31px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-    <div id="inner-nav"></div>
-    <div id="container">
-        <div id="profile">
-            <div id="image">
-                <img id="profile-photo" src="http://christpa.github.io/cv/images/profile.jpg" alt="Profile-Image">
-                <a href="#"><i class="fas fa-pen stroke-transparent"></i></a>
-            </div>
-            <p id="name">Christian Page PhD<br><span id="email">Christian.Page@fhi.no</span></p>
-            <p id="designation">Reseracher<br><span id="college">Norwegian Institute of Public Health</span></p>
-            <div id="social-links"><a href="#"><i class="fab fa-facebook-f stroke-transparent"></i></a><a><i class="fab fa-twitter stroke-transparent"></i></a><a><i class="fab fa-linkedin-in stroke-transparent"></i></a><a><i class="fab fa-github stroke-transparent"></i></a></div>
-            <hr width="100%">
-            <div id="about">
-                <p style="display:inline;">About</p>
-                <a href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a>
-            </div>
-             <p id="education">Education<br><strong>PhD in Genetic Epidemiology</strong></p>
-            <p id="more-about">More about me<br><span>Statistical Genetics and Computational Epidemiology</span></p>
-        </div>
-        <div id="info-cards">
-            <div class="card">
-                  <p><i class="fas fa-briefcase stroke-transparent"></i>&nbsp;&nbsp;&nbsp;Work Experience</p>
-               <ul>
-                    <li><p class="tags">Norwegian Institute of Public Health<br><span>Researcher in epidemiology of ageing and chronic diseases | <span>November, 2022</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                    <li><p class="tags">University of Oslo<br><span>Postdoctoral Researcher in Pharmacoepidemiology on antidepressants use during pregnancy and childhood school performance | <span>2010-2012</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                     <li><p class="tags">Oslo University Hospital<br><span>Postdoctoral Researcher in epigenetic epidemiology of melanoma of the skin | <span>2007-2010</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                    <li><p class="tags">Univeristy of Oslo<br><span>PhD candidate in genetic epidemiology & biostatistics at the Multiple Sclerosis research group | <span>2006-2007</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                </ul>
-            <div class="card">
-                <p><i class="fas fa-graduation-cap stroke-transparent"></i>&nbsp;&nbsp;&nbsp;Mobility</p>
-                <ul>
-                    <li><p class="tags">Columbia University<br><span>Visiting Research Fellow at Department of Environmental Health Sciences, Mailman School of Public Health with Andrea Baccarelli’s Research group in Precision Medicine | <span> Mar - Dec 2018</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                    <li><p class="tags">University of California<br><span> Visiting Scientist in Lisa Barcello’s lab in Genetic Epidemiology at University of California, Berkeley | <span>Feb - Jun 2013</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                </ul>
-            </div>
-            </div>
-                <div class="card">
-                <p><i class="fas fa-graduation-cap stroke-transparent"></i>&nbsp;&nbsp;&nbsp;Education</p>
-                <ul>
-                    <li><p class="tags">Univeristy of Oslo<br><span>PhD, Genetic Epidemiology | <span>2012-2016</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                    <li><p class="tags">Norwegian Univeristy of Science and Technology<br><span>MSc., Statistics | <span>2010-2012</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                     <li><p class="tags">Norwegian Univeristy of Science and Technology<br><span>BSc., Mathematical Biology (Ecology) | <span>2007-2010</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                    <li><p class="tags">Norwegian Humanistic Academy<br><span>Idea, Culture & Society | <span>2006-2007</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                </ul>
-            </div>
-             
-            
-            
-         
-             <div class="card">
-               
-                <p><i class="fas fa-graduation-cap stroke-transparent"></i>&nbsp;&nbsp;&nbsp;Reseach Interest</p>
-                <ul>
-                    <li><p class="tags">Intergenerational Transmission of Health and Disease<br><span> Text Here | <span> Something more here</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                    <li><p class="tags">Pregnancy Reserach & Womans Health Issues <br><span> Text Here | <span> Something more here</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                     <li><p class="tags">Computational Epidemiology <br><span> Text Here | <span> Something more here</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                     <li><p class="tags">Genetic Epidemiology<br><span> Text Here | <span> Something more here</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                </ul>
-               <! -- Add "card" on funding -->  
-               <div class="card">      
-                 <p><i class="fas fa-briefcase stroke-transparent"></i>&nbsp;&nbsp;&nbsp;Ongoing Project Participation</p>
-                <ul>
-                    <li><p class="tags"><a href="https://www.fhi.no/en/cristin-projects/ongoing/study-of-assisted-reproductive-technology-start--epigenic-mechanisms/">The Study of Assisted Reproductive Technology (START)</a>
-                        <br><span>The main aim of the project is to understand health consequences of subfertility, and to examine how genetic and epigenetic differences are associated with subfertility and the use of assisted reproductive technologies (ART) | <span>2018-2028</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                    <li><p class="tags"><a href="https://www.fhi.no/en/studies/painfact/">PainFACT</a><br><span>PainFACT’s main objective is to identify the causal mechanisms associating chronic pain and hyperalgesia with anxiety, depression, fatigue and cardiovascular disease (core comorbidities) and multimorbidity. | <span>2022-2025</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                </ul>
-           </div>
-          </div>
-            <div class="card">
-                <p><i class="fas fa-briefcase stroke-transparent"></i>&nbsp;&nbsp;&nbsp;Selected Publications</p>
-                <ul>
-                    <li><p class="tags">Assessing Genome-Wide Significance for the Detection of Differentially Methylated Regions<br><span>CM Page, L Vos, TB Rounge, HF Harbo, and BK Andreassen | <span> SAGMB (2018)</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                     <li><p class="tags">DNA Methylation in Newborns Conceived by Assisted Reproductive Technology<br><span>SE H˚aberg, CM Page, Y Lee, HE Nustad, et.al. | <span> Nature Communication (2022)</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                     <li><p class="tags">Bayesian mixed modelling approach for estimating heritability<br><span>HE Nustad*, CM Page*, AH Reiner, M Zucknick, and M LeBlanc | <span> BMC Preceedings (2018)</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                    <li><p class="tags">Melanoma staging: Varying precision and terminal digit clustering in Breslow thickness data is evident in a population based study<br><span>MB Veierod, CM Page, S Aaserud, et.al. | <span> Journal of the American Academy of Dermatology (2018)</span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                    <li><p class="tags">Full Publication list on PubMed<br><span><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Christian+M+Page">Clic Here</a>| <span> Last check on Jan 2023 </span></span></p>
-                        <a class="edit" href="#"><i class="fas fa-pen stroke-transparent-blue"></i></a></li>
-                   </ul>
-           </div>
-        </div>
+<header>
+  <div class="container">
+
+    <nav aria-label="Main navigation">
+
+      <a class="logo" href="index.html">
+        Christian Page
+      </a>
+
+      <div class="nav-links">
+        <a href="research.html">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="publications.html">Publications</a>
+        <a href="software.html">Software</a>
+        <a href="cv.html" aria-current="page">About / CV</a>
+      </div>
+
+    </nav>
+
+  </div>
+</header>
+
+
+<!-- INTRODUCTION -->
+
+<div class="hero">
+
+  <div class="container">
+
+    <div class="subtitle">
+      Academic Curriculum Vitae
     </div>
-    
+
+    <h1>Christian Magnus Page</h1>
+
+    <p>
+      Researcher in Genetic and Computational Epidemiology
+      <br>
+      Norwegian Institute of Public Health (FHI), Norway
+    </p>
+
+    <p>
+      I am an epidemiologist with a background in
+      statistics, genetic epidemiology, and computational
+      methods. My research focuses on understanding the
+      genetic, environmental, and familial determinants
+      of health and disease through large-scale
+      population-based studies.
+    </p>
+
+    <div class="profile-links">
+
+      <a href="mailto:Christian.Page@fhi.no">
+        Email
+      </a>
+
+      <a href="https://orcid.org/0000-0002-1897-3666">
+        ORCID
+      </a>
+
+      <a href="https://scholar.google.com/citations?user=l2m-0EkAAAAJ">
+        Google Scholar
+      </a>
+
+      <a href="https://github.com/christpa">
+        GitHub
+      </a>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- RESEARCH EXPERTISE -->
+
+<section>
+
+  <div class="container">
+
+    <h2>Research expertise</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Genetic Epidemiology</h3>
+        <p>
+          Genetic architecture of complex diseases,
+          family-based studies, and integration of
+          genetic and environmental information.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Computational Epidemiology</h3>
+        <p>
+          Large-scale population data, linked health
+          registries, longitudinal analyses, and
+          computational statistical methods.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Causal Inference</h3>
+        <p>
+          Statistical approaches to understanding
+          causal relationships between exposures,
+          treatments, and health outcomes.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Intergenerational Epidemiology</h3>
+        <p>
+          Familial clustering of disease,
+          intergenerational transmission of health,
+          and the contribution of shared genetic
+          and environmental factors.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- EMPLOYMENT -->
+
+<section>
+
+  <div class="container">
+
+    <h2>Academic appointments</h2>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="date">2022 – Present</div>
+        <h3>Senior Researcher</h3>
+        <div class="institution">
+          Norwegian Institute of Public Health
+        </div>
+        <p>
+          Research in population-based epidemiology,
+          genetic epidemiology, and chronic disease.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="date">2020 – 2022</div>
+        <h3>Postdoctoral Researcher</h3>
+        <div class="institution">
+          University of Oslo
+        </div>
+        <p>
+          Research involving pharmacoepidemiology
+          and statistical methods.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="date">2017 – 2022</div>
+        <h3>Researcher</h3>
+        <div class="institution">
+          Norwegian Institute of Public Health
+        </div>
+        <p>
+          Centre for Fertility and Health.
+          Epidemiological research involving
+          reproductive health and population data.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="date">2016 – 2020</div>
+        <h3>Postdoctoral Researcher</h3>
+        <div class="institution">
+          Oslo University Hospital
+        </div>
+        <p>
+          Oslo Centre for Biostatistics and
+          Epidemiology.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="date">2015 – 2017</div>
+        <h3>Junior Scientist</h3>
+        <div class="institution">
+          Norwegian Institute of Public Health
+        </div>
+        <p>
+          Department of Non-Communicable Diseases.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- EDUCATION -->
+
+<section class="highlight">
+
+  <div class="container">
+
+    <h2>Education</h2>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="date">2012 – 2016</div>
+        <h3>PhD in Genetic Epidemiology</h3>
+        <div class="institution">
+          University of Oslo
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="date">2010 – 2012</div>
+        <h3>MSc in Statistics</h3>
+        <div class="institution">
+          Norwegian University of Science
+          and Technology (NTNU)
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="date">2007 – 2010</div>
+        <h3>BSc in Mathematical Biology</h3>
+        <div class="institution">
+          Norwegian University of Science
+          and Technology (NTNU)
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- INTERNATIONAL EXPERIENCE -->
+
+<section>
+
+  <div class="container">
+
+    <h2>International research experience</h2>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="date">2018</div>
+        <h3>Visiting Research Fellow</h3>
+        <div class="institution">
+          Columbia University, New York, USA
+        </div>
+        <p>
+          Department of Environmental Health Sciences,
+          Mailman School of Public Health.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="date">2013</div>
+        <h3>Visiting Scientist</h3>
+        <div class="institution">
+          University of California, Berkeley, USA
+        </div>
+        <p>
+          Research in genetic epidemiology.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- RESEARCH PROJECTS -->
+
+<section class="highlight">
+
+  <div class="container">
+
+    <h2>Selected research projects</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Intergenerational Health and Disease</h3>
+        <p>
+          Research on familial clustering of disease
+          and the transmission of health risks
+          across generations.
+        </p>
+        <a href="projects/intergenerational.html">
+          Project details →
+        </a>
+      </div>
+
+      <div class="card">
+        <h3>PainFACT</h3>
+        <p>
+          Research investigating mechanisms linking
+          chronic pain with comorbidities and
+          multimorbidity.
+        </p>
+        <a href="projects/painfact.html">
+          Project details →
+        </a>
+      </div>
+
+      <div class="card">
+        <h3>Reproductive Epidemiology</h3>
+        <p>
+          Population-based research on fertility,
+          reproductive health, and biological
+          determinants of reproductive outcomes.
+        </p>
+        <a href="projects.html">
+          Explore projects →
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- PUBLICATIONS -->
+
+<section>
+
+  <div class="container">
+
+    <h2>Selected publications</h2>
+
+    <div class="publication">
+
+      <strong>
+        Assessing genome-wide significance for the
+        detection of differentially methylated regions
+      </strong>
+
+      <p>
+        Page CM et al. (2018).
+        Statistical Applications in Genetics
+        and Molecular Biology.
+      </p>
+
+      <a href="https://doi.org/10.1515/sagmb-2017-0050">
+        View publication →
+      </a>
+
+    </div>
+
+    <div class="publication">
+
+      <strong>
+        DNA methylation in newborns conceived
+        by assisted reproductive technology
+      </strong>
+
+      <p>
+        Håberg SE et al. (2022).
+        Nature Communications.
+      </p>
+
+    </div>
+
+    <p style="margin-top: 30px;">
+
+      <a href="publications.html">
+        View selected publications →
+      </a>
+
+      &nbsp; | &nbsp;
+
+      <a href="https://scholar.google.com/citations?user=l2m-0EkAAAAJ">
+        Complete publication record →
+      </a>
+
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section>
+
+  <div class="container">
+
+    <h2>Contact</h2>
+
+    <p>
+      <strong>Christian Magnus Page</strong><br>
+      Norwegian Institute of Public Health<br>
+      Oslo, Norway
+    </p>
+
+    <p>
+      Email:
+      <a href="mailto:Christian.Page@fhi.no">
+        Christian.Page@fhi.no
+      </a>
+    </p>
+
+    <p>
+      <a href="https://orcid.org/0000-0002-1897-3666">
+        ORCID
+      </a>
+
+      &nbsp; | &nbsp;
+
+      <a href="https://github.com/christpa">
+        GitHub
+      </a>
+
+      &nbsp; | &nbsp;
+
+      <a href="https://scholar.google.com/citations?user=l2m-0EkAAAAJ">
+        Google Scholar
+      </a>
+    </p>
+
+  </div>
+
+</section>
+
+
+<footer>
+
+  <div class="container">
+
+    <p>© Christian Page</p>
+
+    <p>
+      Genetic and Computational Epidemiology<br>
+      Norwegian Institute of Public Health
+    </p>
+
+  </div>
+
+</footer>
+
 </body>
 </html>
